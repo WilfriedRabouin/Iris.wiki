@@ -14,7 +14,11 @@ Ratings:
 | Dragon Ball Z - Supersonic Warriors (Europe) | :fire: :fire: :poop: |
 | Dragon Ball Z - The Legacy of Goku (Europe) | :fire: :poop: :poop: |
 | Dragon Ball Z - The Legacy of Goku II (Europe) | :poop: :poop: :poop: |
+| Final Fantasy I & II - Dawn of Souls (Europe) | :fire: :fire: :fire: (to be confirmed) |
+| Final Fantasy IV Advance (Europe) | :fire: :fire: :fire: (to be confirmed) |
 | Final Fantasy Tactics Advance (Europe) | :fire: :fire: :poop: |
+| Final Fantasy V Advance (Europe) | :fire: :poop: :poop: |
+| Final Fantasy VI Advance (Europe) | :fire: :fire: :poop: |
 | F-Zero - Maximum Velocity (USA, Europe) | :fire: :fire: :poop: |
 | Golden Sun (France) | :fire: :fire: :poop: |
 | Kirby - Nightmare in Dream Land (Europe) | :fire: :fire: :fire: (to be confirmed) |
@@ -36,5 +40,6 @@ Ratings:
 | Super Mario Advance 2 - Super Mario World (Europe) | :poop: :poop: :poop: |
 | Super Mario Advance 3 - Yoshi's Island (Europe) | :poop: :poop: :poop: |
 | Super Mario Advance 4 - Super Mario Bros. 3 (Europe) | :fire: :poop: :poop: |
+| Sword of Mana (Europe) | :fire: :poop: :poop: |
 | The Legend of Zelda - A Link to the Past & Four Swords (Europe) | :poop: :poop: :poop: |
 | The Legend of Zelda - The Minish Cap (Europe) | :fire: :poop: :poop: |
