@@ -16,13 +16,15 @@ Ratings:
 | Dragon Ball Z - The Legacy of Goku II (Europe) | :poop: :poop: :poop: |
 | Final Fantasy I & II - Dawn of Souls (Europe) | :fire: :fire: :fire: (to be confirmed) |
 | Final Fantasy IV Advance (Europe) | :fire: :fire: :fire: (to be confirmed) |
-| Final Fantasy Tactics Advance (Europe) | :fire: :fire: :poop: |
-| Final Fantasy V Advance (Europe) | :fire: :poop: :poop: |
+| Final Fantasy Tactics Advance (Europe) | :fire: :fire: :fire: (to be confirmed) |
+| Final Fantasy V Advance (Europe) | :fire: :fire: :poop: |
 | Final Fantasy VI Advance (Europe) | :fire: :fire: :poop: |
+| Fire Emblem (Europe) | :fire: :fire: :fire: (to be confirmed) |
 | F-Zero - Maximum Velocity (USA, Europe) | :fire: :fire: :poop: |
 | Golden Sun (France) | :fire: :fire: :poop: |
 | Kirby - Nightmare in Dream Land (Europe) | :fire: :fire: :fire: (to be confirmed) |
-| Mario & Luigi - Superstar Saga (Europe) | :fire: :fire: :poop: |
+| Kirby & the Amazing Mirror (Europe) | :fire: :fire: :fire: (to be confirmed) |
+| Mario & Luigi - Superstar Saga (Europe) | :fire: :poop: :poop: |
 | Mario Kart - Super Circuit (Europe) | :fire: :fire: :poop: |
 | Mega Man Zero (USA, Europe) | :fire: :fire: :poop: |
 | Mega Man Zero 2 (Europe) | :fire: :fire: :poop: |
